@@ -1,5 +1,3 @@
-# Footbal API
-
 ## Preview
 The API from [APIFootbal.com](https://apifootball.com/), this API will be use to get list of match schedule for every week. 
 
